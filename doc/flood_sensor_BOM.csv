@@ -12,7 +12,7 @@ Qty;Value;Part Number; Price ;Device;Package;Parts;Description;DIGIKEY;MANUFACTU
 1;1M;;;R-EU_R0805;R0805;R14;RESISTOR, European symbol;;;;;;;86;;;R;
 2;22uF;;;C-EUC1206;C1206;C3, C6;CAPACITOR, European symbol;;;;;;;54;;;C;
 1;3k3;;;R-EU_R0805;R0805;R12;RESISTOR, European symbol;;;;;;;86;;;R;
-1;4.7uF;; 0,04 € ;C-EUC0805;C0805;C4;CAPACITOR, European symbol;;;;;;;88;;;C;
+1;4.7uF;;0,04 €;C-EUC0805;C0805;C4;CAPACITOR, European symbol;;;;;;;88;;;C;
 2;470;;;R-EU_R0805;R0805;R9, R10;RESISTOR, European symbol;;;;;;;86;;;R;
 1;BC847;;;BC847;SOT23;T1;NPN TRANSISTOR;;;;;;;;;;;
 1;BMT1205XH7.5;5V Active Buzzer Magnetic Long Continous Beep Tone Alarm Ringer 12MM;;BMT1205XH7.5;BMT1205XH7.5;SG1;MAGNETIC TRANSDUCER;;;;;unknown;unknown;0;;;;
@@ -21,8 +21,8 @@ Qty;Value;Part Number; Price ;Device;Package;Parts;Description;DIGIKEY;MANUFACTU
 1;HLK-PM013W;;;HLK-PM013W;HLK-PM01;PS1;Hi-Link Power Supply;;;;;;;;;;;
 1;LL4448;;;DIODE-SOD80C;SOD80C;D1;DIODE;;;;;;;;;;;
 1;LM1117;;;V_REG_LM1117SOT223;SOT223;U2;Voltage Regulator LM1117;;;;;;;;VREG-08170;;;
-1;LMV358M;; 0,67 € ;LMV358M;SO08;U5;Dual General Purpose, Low Voltage, Rail-to-Rail Output Operational Amplifiers;;;;;;;0;;;;
+1;LMV358M;;0,67 €;LMV358M;SO08;U5;Dual General Purpose, Low Voltage, Rail-to-Rail Output Operational Amplifiers;;;;;;;0;;;;
 1;MMA8452Q;;;MMA8452Q;QFN-16_0.5MM;U1;MMA8452Q 3-Axis, 12/8-bit Digital Accelerometer;;;;;;;;;;;
 4;MOUNT-HOLE3.0;;;MOUNT-HOLE3.0;3;H1, H2, H3, H4;MOUNTING HOLE with drill center marker;;;;;;;3;;;;
 1;S07K230;;;S07K230;S07K230;VR1;VARISTOR;;;;;;;0;;;;
-2;SWITCHES_B3U-1000P;; 1,56 € ;SWITCHES_B3U-1000P;SWITCHES_B3U-1000P;S1, S2;Switch;SW1020CT-ND;Omron;;B3U-1000P;;;;;;;
+2;SWITCHES_B3U-1000P;;1,56 €;SWITCHES_B3U-1000P;SWITCHES_B3U-1000P;S1, S2;Switch;SW1020CT-ND;Omron;;B3U-1000P;;;;;;;
